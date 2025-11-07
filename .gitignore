@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+venv/
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# Our API key file
+.env
+
+# AutoGen cache
+.cache/
+coding/
